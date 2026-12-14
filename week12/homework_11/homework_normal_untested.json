@@ -1,0 +1,23 @@
+{
+  "task": "圖片問答",
+  "question": "海報上的活動日期與報名代碼是什麼？請指出各自所在位置，只根據圖片回答。",
+  "detail": "auto",
+  "model": "未測",
+  "mode": "未測",
+  "filename": "homework_poster.png",
+  "image": {
+    "mime_type": "image/png",
+    "width": 1200,
+    "height": 900,
+    "original_format": "PNG",
+    "original_bytes": 49488,
+    "sent_bytes": 51368,
+    "original_sha256": "d79b6c408aa60a44033ca125940e54b43f055bda4dbe025522455fe067b0fa07",
+    "sent_sha256": "f0d3321ad68f18a73ca2da59eb7f59c373957051abf2c4e241f92a3adb1cce50"
+  },
+  "result": null,
+  "usage": null,
+  "needs_human_review": true,
+  "record_status": "未測追蹤紀錄；不是 App 下載紀錄，沒有呼叫模型。",
+  "note": "本機沒有 API key，且沒有可引用的教師實測紀錄。請完成一次真實 API 提交後，以 App 下載的紀錄取代本檔。"
+}
