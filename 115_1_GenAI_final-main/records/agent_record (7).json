@@ -1,0 +1,24 @@
+{
+  "question": "保力達 B是飲料嗎?",
+  "status": "answered",
+  "answer": "不是一般飲料。查到的官方資料顯示，保力達B 是「含酒精內服液劑」的指示用藥。官方也提醒它含酒精，每次不要超過 30～40 c.c.，不要和咖啡、奶茶、紅茶、沙士混著喝，而且服用後不要開車或做危險工作。另外，長期大量服用會傷害肝臟機能。本系統僅供衛教參考，實際用藥請遵照醫師與藥師指示。",
+  "source_ids": [],
+  "official_urls": [
+    "https://www.fda.gov.tw/TC/newsContent.aspx?chk=5aa64ff4-f96e-4c2d-8801-334c688040a0&id=19297",
+    "https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=t634608&mid=267"
+  ],
+  "sources": {},
+  "steps": [
+    {
+      "輪次": 1,
+      "工具": "search_official_side_effects",
+      "參數": "{\"scope\": \"用藥安全\", \"drug_name\": \"保力達B\"}",
+      "是否執行": "是",
+      "結果摘要": "查到 2 個官方來源",
+      "RAG代號": "-",
+      "官方網址數": 2
+    }
+  ],
+  "end_reason": "正常完成",
+  "api_requests": 4
+}

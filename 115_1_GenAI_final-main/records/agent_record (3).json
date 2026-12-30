@@ -1,0 +1,26 @@
+{
+  "question": "Acetaminophen 有什麼副作用與警語？",
+  "status": "answered",
+  "answer": "Acetaminophen（乙醯胺酚）的官方資料重點如下：\n\n常見副作用／異常反應：\n- 過敏反應：臉、嘴唇、喉嚨腫脹，呼吸困難、蕁麻疹、皮疹、搔癢、嘔吐。\n- 嚴重皮膚反應：少數人可能出現嚴重且可能致命的皮膚反應，如 SJS、TEN、AGEP。\n- 肝臟不適／肝毒性相關症狀：若吃太多、重複吃到含同成分藥品，或合併酒精，可能造成肝臟損傷；可能出現噁心、嘔吐、腸胃不舒服、蒼白、出汗等。\n- 其他少見但嚴重的不良反應：腎小管壞死、低血糖昏迷、凝血異常。\n\n用藥警語／注意事項：\n- 不要重複吃到含 acetaminophen 的藥，很多感冒藥、止痛藥可能含有同成分。\n- 每日總量不要超過 4,000 mg，超過可能傷肝。\n- 不要和酒精併用；有肝臟疾病或飲酒者，肝毒性風險較高。\n- 本身有肝病、肝炎、嚴重腎臟病，使用前要先問醫師。\n- 如果對 acetaminophen 過敏，不要使用。\n- 喉嚨痛若超過 2 天仍未改善，或合併發燒、頭痛、皮疹、噁心、嘔吐，要就醫。\n- 若服用後出現任何異常症狀，尤其是皮膚紅疹、呼吸不順、腫脹等，應立即停藥並就醫。\n\n本系統僅供衛教參考，實際用藥請遵照醫師與藥師指示。",
+  "source_ids": [],
+  "official_urls": [
+    "https://www.fda.gov.tw/TC/newsContent.aspx?id=12117",
+    "https://www.fda.gov.tw/TC/newsContent.aspx?cid=5049&id=27307",
+    "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f636694528105299887#page=1",
+    "https://www.typc.mohw.gov.tw/public/ufile/59/24f56a2e9e3babf03b99971a455c6eb0.pdf#page=1"
+  ],
+  "sources": {},
+  "steps": [
+    {
+      "輪次": 1,
+      "工具": "search_official_side_effects",
+      "參數": "{\"scope\": \"用藥安全\", \"drug_name\": \"Acetaminophen\"}",
+      "是否執行": "是",
+      "結果摘要": "查到 4 個官方來源",
+      "RAG代號": "-",
+      "官方網址數": 4
+    }
+  ],
+  "end_reason": "正常完成",
+  "api_requests": 4
+}

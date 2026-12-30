@@ -1,0 +1,11 @@
+{
+  "question": "明天台北會下雨嗎？",
+  "status": "insufficient",
+  "answer": "這個問題與用藥無關，因此不提供查詢。",
+  "source_ids": [],
+  "official_urls": [],
+  "sources": {},
+  "steps": [],
+  "end_reason": "正常完成",
+  "api_requests": 2
+}
