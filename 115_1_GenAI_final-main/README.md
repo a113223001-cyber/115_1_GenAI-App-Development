@@ -10,7 +10,7 @@
 ## 🌐 線上展示與驗收
 
 - **Streamlit Cloud 雲端網址**：[https://docznmwm7zh3fhdjpnxazd.streamlit.app/](https://docznmwm7zh3fhdjpnxazd.streamlit.app/)
-- **GitHub Repo**：[https://github.com/a113223005/115_1_GenAI_final](https://github.com/a113223005/115_1_GenAI_final)
+- **GitHub Repo**：[https://github.com/a113223001-cyber/115_1_GenAI-App-Development/tree/main/115_1_GenAI_final-main](https://github.com/a113223001-cyber/115_1_GenAI-App-Development/tree/main/115_1_GenAI_final-main)
 - **系統規格**：[SPEC.md](SPEC.md)
 - **期末驗收表**：[期末驗收表.md](期末驗收表.md)
 - **AI 使用紀錄**：[AI使用紀錄.md](AI使用紀錄.md)

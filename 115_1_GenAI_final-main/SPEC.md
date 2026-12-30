@@ -1,7 +1,7 @@
 # 智慧藥袋翻譯與用藥小幫手 — 系統規格書（SPEC.md）
 
 - **雲端 App**：https://docznmwm7zh3fhdjpnxazd.streamlit.app/
-- **GitHub Repo**：https://github.com/a113223005/115_1_GenAI_final
+- **GitHub Repo**：https://github.com/a113223001-cyber/115_1_GenAI-App-Development/tree/main/115_1_GenAI_final-main
 - **驗收版本日期**：2026-12-27
 
 ## 1. 專案目標與架構
